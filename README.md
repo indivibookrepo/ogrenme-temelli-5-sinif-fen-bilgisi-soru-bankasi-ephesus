@@ -1,0 +1,1 @@
+# ogrenme-temelli-5-sinif-fen-bilgisi-soru-bankasi-ephesus
